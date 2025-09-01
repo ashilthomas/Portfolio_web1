@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" rel="stylesheet">
+  <script src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY&callback=initMap" async defer></script>
+  <script src="https://unpkg.com/isotope-layout@3/dist/isotope.pkgd.min.js"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+
+  
+</head>
+<body>
+  <div id="preloader">
+    <div class="loader"></div>
+</div>
+
+  <!-- Desktop Sidebar -->
+  <nav class="sidebar desktop-sidebar">
+    <img src="https://themewagon.github.io/iPortfolio/assets/img/my-profile-img.jpg" class="rounded-circle" alt="Profile Image" />
+    <h1>Ashil Thomas</h1>
+
+    <div class="social-icons">
+      <a class="social-icon" href="#home"><i class="fa-brands fa-facebook-f"></i></a>
+      <a class="social-icon" href="#home"><i class="fa-brands fa-instagram"></i></a>
+      <a class="social-icon" href="#home"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a class="social-icon" href="#home"><i class="fa-brands fa-github"></i></a>
+      <a class="social-icon" href="#home"><i class="fa-brands fa-github"></i></a>
+    </div>
+
+    <nav class="sidebar-content">
+      <a href="#home"><i class="bi bi-house me-2 icon"></i> Home</a>
+      <a href="#about"><i class="bi bi-person me-2 icon"></i>About</a>
+      <a href="#resume"><i class="bi bi-file-earmark-text me-2 icon"></i>Resume</a>
+      <a href="#portfolio"><i class="bi bi-file-earmark-text me-2 icon"></i>Portfolio</a>
+      <a href="#services"><i class="bi bi-hdd-stack me-2 icon"></i>Services</a>
+      <a href="#dropdown"><i class="bi bi-menu-button me-2 icon"></i>Dropdown</a>
+      <a href="#contact"><i class="bi bi-envelope me-2 icon"></i>Contact</a>
+    </nav>
+  </nav>
+
+  <!-- Mobile Offcanvas Toggle Button -->
+  <button id="sidebarToggleBtn" class="side-bar-btn btn btn-primary d-lg-none rounded-circle" type="button"
+  data-bs-toggle="offcanvas" data-bs-backdrop="false"  data-bs-target="#offcanvasExample" aria-controls="offcanvasExample">
+  <span id="menuIcon">☰</span>
+</button>
+
+
+  <!-- Mobile Offcanvas Sidebar -->
+  <div class="offcanvas  sidebar mobile-sidebar offcanvas-start  d-lg-none" tabindex="-1" id="offcanvasExample" aria-labelledby="offcanvasExampleLabel">
+   
+   <div class="">
+
+ 
+    <img src="https://themewagon.github.io/iPortfolio/assets/img/my-profile-img.jpg"  class="rounded-circle" alt="Profile Image" />
+    <h1>Ashil Thomas</h1>
+
+    <div class="social-icons">
+      <a class="social-icon" href="#home"><i class="fa-brands fa-facebook-f"></i></a>
+      <a class="social-icon" href="#home"><i class="fa-brands fa-instagram"></i></a>
+      <a class="social-icon" href="#home"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a class="social-icon" href="#home"><i class="fa-brands fa-github"></i></a>
+      <a class="social-icon" href="#home"><i class="fa-brands fa-github"></i></a>
+    </div>
+
+    <div class="sidebar-content">
+      <a href="#home"><i class="bi bi-house me-2"></i> Home</a>
+      <a href="#services"><i class="bi bi-person me-2"></i>About</a>
+      <a href="#clients"><i class="bi bi-file-earmark-text me-2"></i>Resume</a>
+      <a href="#clients"><i class="bi bi-file-earmark-text me-2"></i>Portfolio</a>
+      <a href="#contact"><i class="bi bi-hdd-stack me-2"></i>Services</a>
+      <a href="#contact"><i class="bi bi-menu-button me-2"></i>Dropdown</a>
+      <a href="#contact"><i class="bi bi-envelope me-2"></i>Contact</a>
+    </div>
+</div>
+  </div>
+
+  <main class="">
+    
+<section id="home" style="padding: 0;">
+  
+    <div class="main">
+        <img src="https://themewagon.github.io/iPortfolio/assets/img/hero-bg.jpg" alt="">
+        <div class="overlay"></div>
+        <div class="hero-contant">
+
+     
+        <h1 >Ashil Thomas</h1>
+       
+        <h2 aria-label="Hi! I'm a developer">
+            Hi! I'm a&nbsp;<span class="typewriter"></span>
+          </h2>  
+    </div>
+     
+    </div>
+  </section>
+ 
+  
+
+   <section class="container " id="about">
+        <h2 class="scroll-trigger">About</h2>
+        <p class="mb-5 scroll-trigger">Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</p>
+        <div class=" row scroll-trigger">
+            <img src="https://themewagon.github.io/iPortfolio/assets/img/my-profile-img.jpg" class="img-card col-12 col-md-6 col-lg-4 img-fluid" alt="">
+            <div class="col-12 col-md-6 col-lg-8 ">
+                <h2 class="fs-4 fw-medium about-head">Full Stack Web Developer</h2>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua</p>
+                <div class="row mt-4">
+                    <div class="col-12 col-md-6 ">
+                        <ul  id="infoList1">
+                           
+                        </ul>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <ul  id="infoList2" class="">
+                            
+                        </ul>
+                    </div>
+                </div>
+                <p class="mt-2">
+                    Officiis eligendi itaque labore et dolorum mollitia officiis optio vero. Quisquam sunt adipisci omnis et ut. Nulla accusantium dolor incidunt officia tempore. Et eius omnis. Cupiditate ut dicta maxime officiis quidem quia. Sed et consectetur qui quia repellendus itaque neque.
+                </p>
+            </div>
+        </div>
+    </section>
+
+   
+    <section class="container">
+  
+        <div class="wrapper scroll-trigger px-5">
+            <div class="row counters ">
+              <div class="col-12 col-md-6 col-lg-3 counter-box">
+                <i class="bi bi-emoji-smile"></i>
+                <span class="count" data-target="232">0</span>
+                <p>
+                  <strong>Happy clients</strong>
+                  <span>consequuntur quae</span>
+                </p>
+              </div>
+              <div class="col-12 col-md-6 col-lg-3 counter-box">
+                <i class="bi bi-journal-richtext"></i>
+                <span class="count" data-target="521">0</span>
+                <p>
+                  <strong>Projects</strong>
+                  <span>adipisci atque cum quia aut</span>
+                </p>
+              </div>
+              <div class="col-12 col-md-6 col-lg-3 counter-box">
+                <i class="bi bi-headset"></i>
+                <span class="count" data-target="1453">0</span>
+                <p>
+                  <strong>Hours Of Support</strong>
+                  <span>aut commodi quaerat</span>
+                </p>
+              </div>
+              <div class="col-12 col-md-6 col-lg-3 counter-box">
+                <i class="bi bi-headset"></i>
+                <span class="count" data-target="32">0</span>
+                <p>
+                  <strong>Hours Of Support</strong>
+                  <span>aut commodi quaerat</span>
+                </p>
+              </div>
+            </div>
+          </div>
+          
+    </section>
+    <section class="skills" >
+        <div class="container scroll-trigger">
+            <div>
+                <h2 class="fw-semibold skills-head">Skills</h2>
+                <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
+            </div>
+            <div class="container my-5">
+                <div class="row">
+                  <div class="col-md-6">
+                    <div class="skill">
+                      <div class="d-flex justify-content-between">
+                        <span>HTML</span>
+                        <span>100%</span>
+                      </div>
+                      <div class="progress">
+                        <div class="progress-bar" style="width: 100%"></div>
+                      </div>
+                    </div>
+                    <div class="skill">
+                      <div class="d-flex justify-content-between">
+                        <span>CSS</span>
+                        <span>90%</span>
+                      </div>
+                      <div class="progress">
+                        <div class="progress-bar" style="width: 90%"></div>
+                      </div>
+                    </div>
+                    <div class="skill">
+                      <div class="d-flex justify-content-between">
+                        <span>JavaScript</span>
+                        <span>75%</span>
+                      </div>
+                      <div class="progress">
+                        <div class="progress-bar" style="width: 75%"></div>
+                      </div>
+                    </div>
+                  </div>
+              
+                  <div class="col-md-6">
+                    <div class="skill">
+                      <div class="d-flex justify-content-between">
+                        <span>PHP</span>
+                        <span>80%</span>
+                      </div>
+                      <div class="progress">
+                        <div class="progress-bar" style="width: 80%"></div>
+                      </div>
+                    </div>
+                    <div class="skill">
+                      <div class="d-flex justify-content-between">
+                        <span>WordPress/CMS</span>
+                        <span>90%</span>
+                      </div>
+                      <div class="progress">
+                        <div class="progress-bar" style="width: 90%"></div>
+                      </div>
+                    </div>
+                    <div class="skill">
+                      <div class="d-flex justify-content-between">
+                        <span>Photoshop</span>
+                        <span>55%</span>
+                      </div>
+                      <div class="progress">
+                        <div class="progress-bar" style="width: 55%"></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+
+        </div>
+
+    </section>
+    <section id="resume">
+     
+        <div class="container scroll-trigger my-5">
+            <h2 class="fw-semibold">Resume</h2>
+            <p class="pb-5">Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</p>
+            <div class="row">
+              <!-- Left Column -->
+              <div class="col-md-6">
+                <h2 class="section-title">Summary</h2>
+                <div class="timeline-block mb-5">
+                  <div class="mb-3">
+                    <h5><strong>BRANDON JOHNSON</strong></h5>
+                    <p><em>Innovative and deadline-driven Graphic Designer with 3+ years of experience designing and developing user-centered digital/print marketing material from initial concept to final, polished deliverable.</em></p>
+                    <ul>
+                      <li>Portland par 127, Orlando, FL</li>
+                      <li>(123) 456-7891</li>
+                      <li>alice.barkley@example.com</li>
+                    </ul>
+                  </div>
+                </div>
+          
+                <h2 class="section-title">Education</h2>
+                <div class="timeline-line">
+                  <div class="timeline-block">
+                    <h5><strong>MASTER OF FINE ARTS & GRAPHIC DESIGN</strong></h5>
+                    <p><strong>2015 - 2016</strong><br>
+                      <em>Rochester Institute of Technology, Rochester, NY</em></p>
+                    <p>Et sed aliquam labore tempore sed quisquam iusto autem sit. Ea vero voluptatum qui ut dignissimos deleniti.</p>
+                  </div>
+                  <div class="timeline-block">
+                    <h5><strong>BACHELOR OF FINE ARTS & GRAPHIC DESIGN</strong></h5>
+                    <p><strong>2010 - 2014</strong><br>
+                      <em>Rochester Institute of Technology, Rochester, NY</em></p>
+                    <p>Reiciendis et quis Eius vel ratione eius unde vitae rerum voluptates asperiores voluptatem.</p>
+                  </div>
+                </div>
+              </div>
+          
+              <!-- Right Column -->
+              <div class="col-md-6">
+                <h2 class="section-title">Professional Experience</h2>
+                <div class="timeline-line">
+                  <div class="timeline-block">
+                    <h5><strong>SENIOR GRAPHIC DESIGN SPECIALIST</strong></h5>
+                    <p><strong>2019 - Present</strong><br>
+                      <em>Experion, New York, NY</em></p>
+                    <ul>
+                      <li>Lead in the design, development, and implementation of the graphic layout.</li>
+                      <li>Delegate tasks to the team and provide counsel on all aspects of the project.</li>
+                      <li>Supervise assessment to ensure quality and accuracy of design.</li>
+                      <li>Oversee production project budgets from $2,000 - $25,000.</li>
+                    </ul>
+                  </div>
+                  <div class="timeline-block">
+                    <h5><strong>GRAPHIC DESIGN SPECIALIST</strong></h5>
+                    <p><strong>2017 - 2018</strong><br>
+                      <em>Stepping Stone Advertising, New York, NY</em></p>
+                    <ul>
+                      <li>Developed marketing programs (logos, brochures, infographics).</li>
+                      <li>Managed up to 5 projects or tasks at a time under pressure.</li>
+                      <li>Consulted clients on appropriate graphic design strategies.</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+    </section>
+
+
+    <section id="portfolio" class="portfolio-section" >
+        <div class="container scroll-trigger">
+            <h2>Portfolio</h2>
+            <p>Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</p>
+            <div class="container">
+                <ul class="filter-buttons d-flex justify-content-center flex-wrap">
+                  <li class="active" data-filter="all">All</li>
+                  <li data-filter="app">App</li>
+                  <li data-filter="product">Product</li>
+                  <li data-filter="branding">Branding</li>
+                  <li data-filter="books">Books</li>
+                </ul>
+            
+                <div class="product-grid row g-4" id="productList">
+               
+                  
+                  
+                  
+                    <div class="product-item col-12 col-md-4 col-lg-4" data-category="app">
+                        <div class="image-wrapper">
+                          <img src="https://themewagon.github.io/iPortfolio/assets/img/portfolio/app-1.jpg" class="img-fluid" alt="App 1">
+                          <div class="portfolio-info">
+                            <h4>App 1</h4>
+                            <p>Lorem ipsum, dolor sit amet consectetur</p>
+                            <div class="details-link">
+                              <a href="https://themewagon.github.io/iPortfolio/assets/img/portfolio/app-1.jpg" class="glightbox" data-gallery="portfolio-gallery" title="App 1"><i class="bi bi-zoom-in"></i></a>
+                              <a href="portfolio-details.html"><i class="bi bi-link-45deg"></i></a>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                
+                      <div class="product-item col-12 col-md-4 col-lg-4 "data-category="app">
+                        <div class="image-wrapper">
+                          <img src="https://themewagon.github.io/iPortfolio/assets/img/portfolio/product-1.jpg" class="img-fluid" alt="Product 1">
+                          <div class="portfolio-info">
+                            <h4>Product 1</h4>
+                            <p>Lorem ipsum, dolor sit amet consectetur</p>
+                            <div class="details-link">
+                              <a href="https://themewagon.github.io/iPortfolio/assets/img/portfolio/product-1.jpg" class="glightbox" data-gallery="portfolio-gallery" title="Product 1"><i class="bi bi-zoom-in"></i></a>
+                              <a href="portfolio-details.html"><i class="bi bi-link-45deg"></i></a>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                
+                      <div class="product-item col-12 col-md-4 col-lg-4 "data-category="branding">
+                        <div class="image-wrapper">
+                          <img src="https://themewagon.github.io/iPortfolio/assets/img/portfolio/branding-1.jpg" class="img-fluid" alt="Branding 1">
+                          <div class="portfolio-info">
+                            <h4>Branding 1</h4>
+                            <p>Lorem ipsum, dolor sit amet consectetur</p>
+                            <div class="details-link">
+                              <a href="https://themewagon.github.io/iPortfolio/assets/img/portfolio/branding-1.jpg" class="glightbox" data-gallery="portfolio-gallery" title="Branding 1"><i class="bi bi-zoom-in"></i></a>
+                              <a href="portfolio-details.html"><i class="bi bi-link-45deg"></i></a>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                
+                      <div class="product-item col-12 col-md-4 col-lg-4"data-category="books">
+                        <div class="image-wrapper">
+                          <img src="https://themewagon.github.io/iPortfolio/assets/img/portfolio/books-1.jpg" class="img-fluid" alt="Books 1">
+                          <div class="portfolio-info">
+                            <h4>Books 1</h4>
+                            <p>Lorem ipsum, dolor sit amet consectetur</p>
+                            <div class="details-link">
+                              <a href="https://themewagon.github.io/iPortfolio/assets/img/portfolio/books-1.jpg" class="glightbox" data-gallery="portfolio-gallery" title="Books 1"><i class="bi bi-zoom-in"></i></a>
+                              <a href="portfolio-details.html"><i class="bi bi-link-45deg"></i></a>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                
+                      <div class="product-item col-12 col-md-4 col-lg-4 "data-category="app">
+                        <div class="image-wrapper">
+                          <img src="https://themewagon.github.io/iPortfolio/assets/img/portfolio/app-2.jpg" class="img-fluid" alt="App 2">
+                          <div class="portfolio-info">
+                            <h4>App 2</h4>
+                            <p>Lorem ipsum, dolor sit amet consectetur</p>
+                            <div class="details-link">
+                              <a href="https://themewagon.github.io/iPortfolio/assets/img/portfolio/app-2.jpg" class="glightbox" data-gallery="portfolio-gallery" title="App 2"><i class="bi bi-zoom-in"></i></a>
+                              <a href="portfolio-details.html"><i class="bi bi-link-45deg"></i></a>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                
+                      <div class="product-item col-12 col-md-4 col-lg-4"data-category="branding">
+                        <div class="image-wrapper">
+                          <img src="https://themewagon.github.io/iPortfolio/assets/img/portfolio/branding-2.jpg" class="img-fluid" alt="Branding 2">
+                          <div class="portfolio-info">
+                            <h4>Branding 2</h4>
+                            <p>Lorem ipsum, dolor sit amet consectetur</p>
+                            <div class="details-link">
+                              <a href="https://themewagon.github.io/iPortfolio/assets/img/portfolio/branding-2.jpg" class="glightbox" data-gallery="portfolio-gallery" title="Branding 2"><i class="bi bi-zoom-in"></i></a>
+                              <a href="portfolio-details.html"><i class="bi bi-link-45deg"></i></a>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                
+                      <div class="product-item col-12 col-md-4 col-lg-4"data-category="books">
+                        <div class="image-wrapper">
+                          <img src="https://themewagon.github.io/iPortfolio/assets/img/portfolio/books-2.jpg" class="img-fluid" alt="Books 2">
+                          <div class="portfolio-info">
+                            <h4>Books 2</h4>
+                            <p>Lorem ipsum, dolor sit amet consectetur</p>
+                            <div class="details-link">
+                              <a href="https://themewagon.github.io/iPortfolio/assets/img/portfolio/books-2.jpg" class="glightbox" data-gallery="portfolio-gallery" title="Books 2"><i class="bi bi-zoom-in"></i></a>
+                              <a href="portfolio-details.html"><i class="bi bi-link-45deg"></i></a>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                
+                      <div class="product-item col-12 col-md-4 col-lg-4"data-category="app">
+                        <div class="image-wrapper">
+                          <img src="https://themewagon.github.io/iPortfolio/assets/img/portfolio/app-3.jpg" class="img-fluid" alt="App 3">
+                          <div class="portfolio-info">
+                            <h4>App 3</h4>
+                            <p>Lorem ipsum, dolor sit amet consectetur</p>
+                            <div class="details-link">
+                              <a href="https://themewagon.github.io/iPortfolio/assets/img/portfolio/app-3.jpg" class="glightbox" data-gallery="portfolio-gallery" title="App 3"><i class="bi bi-zoom-in"></i></a>
+                              <a href="portfolio-details.html"><i class="bi bi-link-45deg"></i></a>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                
+                      <div class="product-item col-12 col-md-4 col-lg-4"data-category="product">
+                        <div class="image-wrapper">
+                          <img src="https://themewagon.github.io/iPortfolio/assets/img/portfolio/product-3.jpg" class="img-fluid" alt="Product 3">
+                          <div class="portfolio-info">
+                            <h4>Product 3</h4>
+                            <p>Lorem ipsum, dolor sit amet consectetur</p>
+                            <div class="details-link">
+                              <a href="https://themewagon.github.io/iPortfolio/assets/img/portfolio/product-3.jpg" class="glightbox" data-gallery="portfolio-gallery" title="Product 3"><i class="bi bi-zoom-in"></i></a>
+                              <a href="portfolio-details.html"><i class="bi bi-link-45deg"></i></a>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                
+                      <div class="product-item col-12 col-md-4 col-lg-4"data-category="branding">
+                        <div class="image-wrapper">
+                          <img src="https://themewagon.github.io/iPortfolio/assets/img/portfolio/branding-3.jpg" class="img-fluid" alt="Branding 3">
+                          <div class="portfolio-info">
+                            <h4>Branding 3</h4>
+                            <p>Lorem ipsum, dolor sit amet consectetur</p>
+                            <div class="details-link">
+                              <a href="https://themewagon.github.io/iPortfolio/assets/img/portfolio/branding-3.jpg" class="glightbox" data-gallery="portfolio-gallery" title="Branding 3"><i class="bi bi-zoom-in"></i></a>
+                              <a href="portfolio-details.html"><i class="bi bi-link-45deg"></i></a>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                
+                      <div class="product-item col-12 col-md-4 col-lg-4"data-category="books">
+                        <div class="image-wrapper">
+                          <img src="https://themewagon.github.io/iPortfolio/assets/img/portfolio/books-3.jpg" class="img-fluid" alt="Books 3">
+                          <div class="portfolio-info">
+                            <h4>Books 3</h4>
+                            <p>Lorem ipsum, dolor sit amet consectetur</p>
+                            <div class="details-link">
+                              <a href="https://themewagon.github.io/iPortfolio/assets/img/portfolio/books-3.jpg" class="glightbox" data-gallery="portfolio-gallery" title="Books 3"><i class="bi bi-zoom-in"></i></a>
+                              <a href="portfolio-details.html"><i class="bi bi-link-45deg"></i></a>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                  </div>
+                  
+              </div>
+        </div>
+
+        
+    </section>
+
+
+    <section id="services">
+        <div class="container scroll-trigger">
+
+       
+         <h1 >Services</h1>
+         <p class="pb-3">Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</p>
+         <div class="container">
+            <div class="row gy-4">
+              <div class="col-12 col-md-6 col-lg-4">
+                <div class="service-box">
+                  <div class="services-icon">
+                    <i class="bi bi-briefcase"></i>
+                  </div>
+                  <div class="description">
+                    <h4>Lorem Ipsum</h4>
+                    <p>Voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident.</p>
+                  </div>
+                </div>
+              </div>
+          
+              <div class="col-12 col-md-6 col-lg-4">
+                <div class="service-box">
+                  <div class="services-icon">
+                    <i class="bi bi-briefcase"></i>
+                  </div>
+                  <div class="description">
+                    <h4>Lorem Ipsum</h4>
+                    <p>Voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident.</p>
+                  </div>
+                </div>
+              </div>
+          
+              <div class=" col-12 col-md-6 col-lg-4">
+                <div class="service-box">
+                  <div class="services-icon">
+                    <i class="bi bi-briefcase"></i>
+                  </div>
+                  <div class="description">
+                    <h4>Lorem Ipsum</h4>
+                    <p>Voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident.</p>
+                  </div>
+                </div>
+              </div>
+          
+              <div class="col-12 col-md-6 col-lg-4">
+                <div class="service-box">
+                  <div class="services-icon">
+                    <i class="bi bi-briefcase"></i>
+                  </div>
+                  <div class="description">
+                    <h4>Lorem Ipsum</h4>
+                    <p>Voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident.</p>
+                  </div>
+                </div>
+              </div>
+          
+              <div class="col-12 col-md-6 col-lg-4">
+                <div class="service-box">
+                  <div class="services-icon">
+                    <i class="bi bi-briefcase"></i>
+                  </div>
+                  <div class="description">
+                    <h4>Lorem Ipsum</h4>
+                    <p>Voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident.</p>
+                  </div>
+                </div>
+              </div>
+          
+              <div class="col-12 col-md-6 col-lg-4">
+                <div class="service-box">
+                  <div class="services-icon">
+                    <i class="bi bi-briefcase"></i>
+                  </div>
+                  <div class="description">
+                    <h4>Lorem Ipsum</h4>
+                    <p>Voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+    </section>
+    <section class="testmonial-section" >
+        <div class="container scroll-trigger">
+            <div class=" mb-5">
+              <h2 class="fw-bold">Testimonials</h2>
+              <p class="text-muted">See what our happy clients say about us</p>
+            </div>
+        
+            <div class="container">
+              <!-- Swiper -->
+              <div class="swiper mySwiper">
+                <div class="swiper-wrapper">
+          
+                  <!-- Slides -->
+                  <div class="swiper-slide">
+                    <div class="testimonial-card">
+                      <p class="quote"><i>&ldquo;</i>Proin iaculis purus consequat sem cure digni ssim donec porttitora entum suscipit rhoncus. Accusantium quam, ultricies eget id, aliquam eget nibh et. Maecen aliquam, risus at semper.<i>&rdquo;</i></p>
+                    </div>
+                    <div class="testimonial-profile">
+                      <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="">
+                      <h5>Saul Goodman</h5>
+                      <p>CEO & Founder</p>
+                    </div>
+                  </div>
+          
+                  <div class="swiper-slide">
+                    <div class="testimonial-card">
+                      <p class="quote"><i>&ldquo;</i>Export tempor illum tamen malis malis eram quae irure esse labore quem cillum quid malis quorum velit fore eram velit sunt aliqua noster fugiat irure amet legam anim culpa.<i>&rdquo;</i></p>
+                    </div>
+                    <div class="testimonial-profile">
+                      <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="">
+                      <h5>Sara Wilsson</h5>
+                      <p>Designer</p>
+                    </div>
+                  </div>
+          
+                  <div class="swiper-slide">
+                    <div class="testimonial-card">
+                      <p class="quote"><i>&ldquo;</i>Enim nisi quem export duis labore cillum quae magna enim sint quorum nulla quem veniam duis minim tempor labore quem eram duis noster aute amet eram fore quis sint minim.<i>&rdquo;</i></p>
+                    </div>
+                    <div class="testimonial-profile">
+                      <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="">
+                      <h5>Jena Karlis</h5>
+                      <p>Store Owner</p>
+                    </div>
+                  </div>
+          
+                  <div class="swiper-slide">
+                    <div class="testimonial-card">
+                      <p class="quote"><i>&ldquo;</i>Enim nisi quem export duis labore cillum quae magna enim sint quorum nulla quem veniam duis minim tempor labore quem eram duis noster aute amet eram fore quis sint minim.<i>&rdquo;</i></p>
+                    </div>
+                    <div class="testimonial-profile">
+                      <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="">
+                      <h5>Jena Karlis</h5>
+                      <p>Store Owner</p>
+                    </div>
+                  </div>
+          
+                  <div class="swiper-slide">
+                    <div class="testimonial-card">
+                      <p class="quote"><i>&ldquo;</i>Enim nisi quem export duis labore cillum quae magna enim sint quorum nulla quem veniam duis minim tempor labore quem eram duis noster aute amet eram fore quis sint minim.<i>&rdquo;</i></p>
+                    </div>
+                    <div class="testimonial-profile">
+                      <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="">
+                      <h5>Jena Karlis</h5>
+                      <p>Store Owner</p>
+                    </div>
+                  </div>
+          
+                  <div class="swiper-slide">
+                    <div class="testimonial-card">
+                      <p class="quote"><i>&ldquo;</i>Enim nisi quem export duis labore cillum quae magna enim sint quorum nulla quem veniam duis minim tempor labore quem eram duis noster aute amet eram fore quis sint minim.<i>&rdquo;</i></p>
+                    </div>
+                    <div class="testimonial-profile">
+                      <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="">
+                      <h5>Jena Karlis</h5>
+                      <p>Store Owner</p>
+                    </div>
+                  </div>
+          
+                  <!-- Add more slides as needed -->
+          
+                </div>
+          
+                <!-- Add Pagination & Navigation -->
+               
+              </div>
+            </div>
+          
+    </section>
+    <section id="contact">
+      <div class="container scroll-trigger">
+        <h1>Contact</h1>
+        <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
+        
+        <div class="row gy-4">
+            <!-- Left Contact Info -->
+            <div class="col-lg-5">
+                <div class="contact-left">
+                    <div class="contact-info">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h5>Address</h5>
+                            <p>A108 Adam Street, New York, NY 535022</p>
+                        </div>
+                    </div>
+                    <div class="contact-info">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h5>Call Us</h5>
+                            <p>+1 5589 55488 55</p>
+                        </div>
+                    </div>
+                    <div class="contact-info">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h5>Email Us</h5>
+                            <p>info@example.com</p>
+                        </div>
+                    </div>
+                    <div class="map-container">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3023.9947825286565!2d-74.006058!3d40.712776!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25a31702f65b3%3A0xf512fe25f1460e69!2sDowntown%20Conference%20Center!5e0!3m2!1sen!2sus!4v1649781028276!5m2!1sen!2sus" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Contact Form -->
+            <div class="col-lg-7">
+                <div class="contact-right">
+                    <form action="" class="contact-form">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" placeholder="Enter your name">
+                            </div>
+                            <div class="col-md-6">
+                                <label for="email">Your Email</label>
+                                <input type="email" id="email" placeholder="Enter your email">
+                            </div>
+                        </div>
+                        <div>
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" placeholder="Enter subject">
+                        </div>
+                        <div>
+                            <label for="message">Message</label>
+                            <textarea id="message" placeholder="Type your message..."></textarea>
+                        </div>
+                        <div class="text-center">
+                            <button type="submit">Send Message</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+        
+    </div>
+
+    </section>
+    <footer class="pt-5 pb-5 project-footer scroll-trigger">
+      <h5 class="text-center fs-6">© Copyright iPortfolio All Rights Reserved</h5>
+      <p class="text-center fs-6">Designed by BootstrapMade Distributed by Ashil</p>
+  </footer>
+  </main>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/framer-motion/10.16.1/framer-motion.min.js"></script>
+
+
+  
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+
+
+  <script src="javascript.js"></script>
+</body>
+</html>
